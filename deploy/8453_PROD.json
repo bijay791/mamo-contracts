@@ -1,0 +1,28 @@
+{
+  "admin": "MAMO_MULTISIG",
+  "allowedSlippageInBps": 100,
+  "backend": "MAMO_BACKEND",
+  "chainId": 8453,
+  "deployer": "TESTING_EOA",
+  "compoundFee": 500,
+  "guardian": "MAMO_MULTISIG",
+  "hookGasLimit": 100000,
+  "maxPriceValidTime": 3600,
+  "rewardTokens": [
+    {
+      "heartbeat": 86400,
+      "priceFeed": "CHAINLINK_MORPHO_USD",
+      "reverse": false,
+      "token": "MORPHO"
+    },
+    {
+      "heartbeat": 86400,
+      "priceFeed": "CHAINLINK_WELL_USD",
+      "reverse": false,
+      "token": "xWELL_PROXY"
+    }
+  ],
+  "splitMToken": 0,
+  "splitVault": 10000,
+  "version": "v1"
+}

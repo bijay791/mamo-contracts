@@ -3,6 +3,7 @@
   "allowedSlippageInBps": 100,
   "backend": "TESTING_EOA",
   "chainId": 8453,
+  "deployer": "TESTING_EOA",
   "compoundFee": 100,
   "guardian": "TESTING_EOA",
   "hookGasLimit": 100000,
